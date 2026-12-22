@@ -2,7 +2,7 @@
 
 TAG = (
     "To: Dad. From: the smoke alarm. "
-    "We both know the turkey was a cry for help. "
+    "I screamed at the turkey; you called it seasoning. "
     "Merry Christmas. Batteries inside."
 )
 
